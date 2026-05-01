@@ -1,0 +1,20 @@
+{
+  "project": "Brand Intelligence Scrollytelling App (BISA)",
+  "version": "1.0.0",
+  "layers": {
+    "directives": [
+      "skill_brandextractor.md",
+      "extract_brand_identity.md",
+      "build_aakash_x.md"
+    ],
+    "execution": [
+      "extract_brand_identity.py",
+      "apply_brand_guidelines.py",
+      "apply_brand_spec.py",
+      "generate_placeholder_frames.py"
+    ]
+  },
+  "assets": {
+    "frames": "public/frames/*.webp"
+  }
+}

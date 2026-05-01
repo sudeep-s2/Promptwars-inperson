@@ -1,0 +1,19 @@
+# Skill Prompts & Inputs
+
+## 1. Extract Brand Identity
+**Command:** `python3 execution/extract_brand_identity.py <url>`
+**Example:** `python3 execution/extract_brand_identity.py https://linear.app`
+**Fallback:** If Firecrawl fails, use `read_url_content` and manually update the spec in `tmp/`.
+
+## 2. Apply Brand Specification
+**Command:** `python3 execution/apply_brand_spec.py`
+**Input:** Reads from `tmp/brand_spec_apple_com.md` (Update script path for other brands).
+**Result:** Updates `src/app/globals.css` with branding variables.
+
+## 3. Generate Placeholder Frames
+**Command:** `python3 execution/generate_placeholder_frames.py`
+**Result:** Creates 120 testing frames in `public/frames/` for the scrollytelling component.
+
+## 4. Frontend Component
+**Usage:** `<HeadphoneScroll frameCount={120} />`
+**Location:** `src/components/HeadphoneScroll.tsx`

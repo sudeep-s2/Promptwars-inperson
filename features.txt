@@ -1,0 +1,20 @@
+# Project Features
+
+## 1. Aakash X Scrollytelling
+- High-performance HTML5 Canvas rendering for image sequences.
+- Smooth scroll interpolation using Framer Motion.
+- Dynamic text overlays synchronized with scroll progress.
+- Pure Dark Mode aesthetics (#050505).
+
+## 2. Brand Identity Extraction (Firecrawl Skill)
+- Automated scraping of brand assets (logos, favicons).
+- Color palette detection (Primary, Secondary, Accent).
+- Typography and spacing extraction.
+- UI component specification generation (Buttons, Inputs).
+- Core content summarization in Markdown.
+
+## 3. Brand Guidelines Application (Anthropic Skill)
+- Automated CSS variable injection for brand colors.
+- Google Fonts integration (Poppins & Lora).
+- Standardized typography hierarchy.
+- Consistent color tokens for dark/light themes.
